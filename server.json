@@ -4,7 +4,7 @@
   "title": "LeadFoxConnect",
   "description": "The Marketo MCP server for AI tools. Connect Claude, Cursor, ChatGPT, or any MCP-compatible AI tool to Adobe Marketo Engage and operate Marketo in plain English through 130 purpose-built tools.",
   "version": "0.1.0",
-  "websiteUrl": "https://leadfoxconnect.com",
+  "websiteUrl": "https://leadfoxconnect.com/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=mcp-listings",
   "repository": {
     "url": "https://github.com/LeadFox-Shay/leadfoxconnect",
     "source": "github"
